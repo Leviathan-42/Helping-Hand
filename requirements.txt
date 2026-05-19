@@ -1,0 +1,12 @@
+# Python packages for ClaudePi
+# Install via:  pip install -r requirements.txt
+# (pygame, opencv-python, and RPi.GPIO are better installed via apt on the Pi
+#  — see setup.sh — but listed here for reference)
+#
+# NOTE: We shell out to the Claude Code CLI (`claude -p …`) instead of
+# using the Python `anthropic` SDK — setup.sh installs Node and the
+# @anthropic-ai/claude-code npm package, not this list.
+
+opencv-python>=4.9.0
+pygame>=2.5.0
+RPi.GPIO>=0.7.1
